@@ -1,0 +1,14 @@
+package StreamApi;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+
+public class FilterExample {
+    public static void main(String[] args) {
+        List<Integer> numbers = Arrays.asList(10,15,20,25,30);
+        List<Integer> even = numbers.stream().filter(n-> n%2== 0).collect(Collectors.toList());
+        System.out.println(even);
+    }
+}
